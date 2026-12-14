@@ -1,0 +1,8 @@
+{
+  "ports": "spatie/laravel-csp",
+  "parity": "partial",
+  "missing": [
+    "Built-in presets other than Basic (Google Analytics, Google Fonts, Stripe, Laravel Pulse and others)",
+    "Policy in a <meta> tag (@cspMetaTag and @cspMetaTagReportOnly)"
+  ]
+}
